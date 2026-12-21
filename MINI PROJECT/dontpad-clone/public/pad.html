@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PadClone</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/pad.css">
+</head>
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="status-bar">
+    <svg class="status-svg"></svg>
+    <p class="status-text">idle</p>
+  </div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="url-box">
+        <span class="url-label">Your pad URL</span>
+        <code id="urlDisplay">—</code>
+        <button id="copyUrl" title="Copy link">Copy</button>
+      </div>
+      <div class="pin-box">
+        <span class="url-label">Pad PIN</span>
+        <code id="pinDisplay">••••</code>
+        <button id="showPin" title="Show PIN">Show</button>
+      </div>
+
+      <div class="files-section">
+        <div class="files-head">
+          <h3>Files</h3>
+          <button id="addFileBtn" class="btn small">+ Upload</button>
+        </div>
+        <input type="file" id="fileInput" hidden />
+        <ul id="fileList" class="file-list"></ul>
+        <p id="fileEmpty" class="empty">No files yet. Upload a photo or document.</p>
+      </div>
+
+      <div class="danger-zone">
+        <button id="deletePadBtn" class="btn danger">Delete pad</button>
+      </div>
+    </aside>
+
+    <main class="editor-wrap">
+      <textarea id="text" placeholder="Start typing… (Tab inserts a tab)"></textarea>
+    </main>
+  </div>
+
+  <!-- PIN overlay: shown on load if pad is locked -->
+  <div id="pinOverlay" class="overlay">
+    <div class="modal pin-modal">
+      <h3>Enter PIN</h3>
+      <p id="pinMessage">This pad is locked. Enter the 4–8 digit PIN to view or edit.</p>
+      <input type="password" id="pinInput" inputmode="numeric" maxlength="8"
+        placeholder="••••••••" autocomplete="off" />
+      <div class="pin-actions">
+        <button id="pinSubmit" class="btn primary">Unlock</button>
+        <button id="pinCancel" class="btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- New pad PIN setup -->
+  <div id="setupOverlay" class="overlay">
+    <div class="modal pin-modal">
+      <h3>Set a PIN</h3>
+      <p>New pad. Choose a 4–8 digit PIN to lock it.</p>
+      <input type="password" id="setupPin" inputmode="numeric" maxlength="8"
+        placeholder="••••••••" autocomplete="off" />
+      <div class="pin-actions">
+        <button id="setupSubmit" class="btn primary">Create & lock</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/pad.js"></script>
+</body>
+</html>
