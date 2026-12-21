@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentiment Analysis</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; background: #f4f6fb; color: #222;
+         display: flex; justify-content: center; padding: 40px 16px; }
+  .card { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.08);
+          width: 100%; max-width: 640px; padding: 28px; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  p.sub { color: #666; margin: 0 0 20px; font-size: 14px; }
+  textarea { width: 100%; min-height: 110px; padding: 12px; border: 1px solid #ccd;
+             border-radius: 8px; font-size: 15px; box-sizing: border-box; resize: vertical; }
+  button { margin-top: 12px; background: #3f51b5; color: #fff; border: 0; border-radius: 8px;
+           padding: 10px 22px; font-size: 15px; cursor: pointer; }
+  button:hover { background: #303f9f; }
+  .result { margin-top: 24px; display: none; }
+  .result.show { display: block; }
+  .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; color: #fff;
+           font-weight: 600; font-size: 15px; }
+  .metrics { margin-top: 14px; font-size: 14px; line-height: 1.7; color: #444; }
+  .bar { height: 8px; background: #eee; border-radius: 4px; margin-top: 6px; width: 100%; }
+  .bar > div { height: 100%; border-radius: 4px; }
+</style>
+</head>
+<body>
+<form class="card" method="post">
+  <h1>Sentiment Analysis</h1>
+  <p class="sub">Powered by Flask + TextBlob. Enter any English text to see its sentiment.</p>
+  <textarea name="text" placeholder="e.g. I absolutely loved the new software update, but the price is a bit steep!">{{ text }}</textarea>
+  <button type="submit">Analyze</button>
+  {% if result %}
+  <div class="result show">
+    <span class="badge" style="background: {{ result.color }}">{{ result.label }}</span>
+    <div class="metrics">
+      Polarity: <b>{{ result.polarity }}</b> &nbsp;|&nbsp;
+      Subjectivity: <b>{{ result.subjectivity }}</b> &nbsp;|&nbsp;
+      Words: <b>{{ result.words }}</b>
+      <div class="bar"><div style="width: {{ (result.polarity + 1) * 50 }}%; background: {{ result.color }}"></div></div>
+      <small>Polarity scale: -1 (most negative) to +1 (most positive)</small>
+    </div>
+  </div>
+  {% endif %}
+</form>
+</body>
+</html>

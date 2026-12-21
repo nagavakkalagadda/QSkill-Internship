@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Online Grievance System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="scene" id="scene">
+    <div class="grid-floor"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="cube cube-1"></div>
+    <div class="cube cube-2"></div>
+    <div class="cube cube-3"></div>
+    <div class="cube cube-4"></div>
+    <div class="cube cube-5"></div>
+    <div class="cube cube-6"></div>
+  </div>
+
+  <main class="auth-wrap">
+    <div class="brand">
+      <div class="logo"><span class="logo-mark"></span></div>
+      <div class="brand-text">
+        <h1>Online Grievance System</h1>
+        <p>BATCH 15 · Guide: Mr. NAGARAJ M · Section C</p>
+      </div>
+    </div>
+
+    <div class="card glass" id="card">
+      <h2 class="card-title">Create account</h2>
+      <p class="card-sub">Register with your USN to file grievances</p>
+
+      <form id="registerForm" class="form">
+        <div class="field">
+          <label for="regUsn">USN <span class="req">*</span></label>
+          <input id="regUsn" name="usn" type="text" placeholder="e.g. 3VC24CS144" required />
+        </div>
+        <div class="field">
+          <label for="regName">Full Name <span class="req">*</span></label>
+          <input id="regName" name="name" type="text" placeholder="Your full name" required />
+        </div>
+        <div class="field">
+          <label for="regEmail">Email</label>
+          <input id="regEmail" name="email" type="email" placeholder="you@college.edu" />
+        </div>
+        <div class="field">
+          <label for="regDept">Department</label>
+          <input id="regDept" name="department" type="text" placeholder="e.g. CSE" />
+        </div>
+        <div class="field">
+          <label for="regPass">Password <span class="req">*</span></label>
+          <input id="regPass" name="password" type="password" placeholder="Min. 6 characters" required />
+        </div>
+        <button type="submit" class="btn-primary">Register</button>
+      </form>
+
+      <div class="card-foot">
+        <span id="regErr" class="err hidden"></span>
+        <p class="muted">Already have an account? <a href="index.html">Sign in</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+Date,Product,Category,Region,Units,Unit_Price,Revenue,Customer_Rating
+2026-11-05,Bookshelf,Furniture,South,4,84.25,337.0,2.7
+2026-11-24,Smartphone,Electronics,North,18,352.16,6338.88,2.1
+2026-10-04,Smart TV,Electronics,Central,8,804.28,6434.24,2.6
+2026-11-27,Bookshelf,Furniture,Central,18,151.32,2723.76,2.8
+2026-11-13,Laptop,Electronics,East,6,1273.6,7641.6,2.5
+2026-10-13,Blender,Home & Kitchen,East,4,35.56,142.24,4.5
+2026-11-28,Standing Desk,Furniture,Central,9,703.56,6332.04,2.4
+2026-12-20,Vacuum Cleaner,Home & Kitchen,Central,3,246.97,740.91,4.7
+2026-10-09,Blender,Home & Kitchen,North,19,41.54,789.26,4.0
+2026-10-13,Coffee Maker,Home & Kitchen,West,3,108.43,325.29,2.8
+2026-11-15,Bookshelf,Furniture,South,12,107.65,1291.8,4.0
+2026-10-22,Bookshelf,Furniture,Central,3,183.55,550.65,4.2
+2026-12-21,Headphones,Electronics,Central,15,72.43,1086.45,2.7
+2026-10-05,Blender,Home & Kitchen,East,2,43.74,87.48,3.2
+2026-12-12,Smartphone,Electronics,East,7,847.88,5935.16,2.6
+2026-12-22,Desk Lamp,Home & Kitchen,West,13,54.81,712.53,2.4
+2026-12-08,Headphones,Electronics,East,8,118.12,944.96,4.2
+2026-10-29,Vacuum Cleaner,Home & Kitchen,South,19,211.86,4025.34,3.5
+2026-10-20,Smartphone,Electronics,South,2,816.66,1633.32,4.4
+2026-11-18,Vacuum Cleaner,Home & Kitchen,Central,20,134.61,2692.2,5.0
+2026-10-02,Office Chair,Furniture,North,9,489.88,4408.92,4.0
+2026-11-13,Office Chair,Furniture,North,9,419.01,3771.09,2.9
+2026-11-03,Headphones,Electronics,Central,15,25.41,381.15,4.3
+2026-11-08,Office Chair,Furniture,Central,4,454.68,1818.72,3.8
+2026-12-09,Headphones,Electronics,Central,12,120.31,1443.72,4.8
+2026-10-15,Standing Desk,Furniture,East,11,544.3,5987.3,4.6
+2026-12-12,Coffee Maker,Home & Kitchen,North,8,44.63,357.04,2.3
+2026-12-08,Desk Lamp,Home & Kitchen,South,3,59.01,177.03,2.4
+2026-12-07,Desk Lamp,Home & Kitchen,Central,18,22.43,403.74,3.3
+2026-12-28,Smart TV,Electronics,South,18,1004.21,18075.78,4.1
+2026-12-06,Vacuum Cleaner,Home & Kitchen,West,12,220.76,2649.12,2.4
+2026-12-15,Smart TV,Electronics,Central,3,670.47,2011.41,2.7
+2026-12-20,Smart TV,Electronics,North,1,456.79,456.79,2.7
+2026-10-31,Laptop,Electronics,East,11,803.14,8834.54,4.0
+2026-12-13,Smart TV,Electronics,Central,18,505.85,9105.3,3.4
+2026-10-13,Desk Lamp,Home & Kitchen,West,14,23.57,329.98,3.1
+2026-10-07,Vacuum Cleaner,Home & Kitchen,North,15,318.68,4780.2,2.2
+2026-10-25,Blender,Home & Kitchen,Central,4,44.92,179.68,3.3
+2026-11-01,Vacuum Cleaner,Home & Kitchen,North,6,184.07,1104.42,3.3
+2026-12-09,Office Chair,Furniture,North,4,167.71,670.84,4.9
+2026-12-01,Smart TV,Electronics,South,6,725.13,4350.78,4.6
+2026-11-19,Laptop,Electronics,East,6,1034.23,6205.38,4.8
+2026-12-11,Desk Lamp,Home & Kitchen,West,10,34.04,340.4,2.5
+2026-12-14,Coffee Maker,Home & Kitchen,Central,7,117.5,822.5,2.2
+2026-12-01,Blender,Home & Kitchen,Central,2,33.01,66.02,4.8
+2026-12-05,Office Chair,Furniture,North,6,169.91,1019.46,4.6
+2026-10-31,Smartphone,Electronics,West,20,340.78,6815.6,2.4
+2026-10-06,Standing Desk,Furniture,Central,8,589.46,4715.68,2.2
+2026-11-10,Bookshelf,Furniture,East,19,176.09,3345.71,2.6
+2026-10-17,Blender,Home & Kitchen,East,8,45.94,367.52,3.4
+2026-12-12,Smartphone,Electronics,North,1,574.97,574.97,2.2
+2026-11-14,Smart TV,Electronics,North,17,612.16,10406.72,4.6
+2026-12-09,Blender,Home & Kitchen,East,10,39.46,394.6,3.8
+2026-12-10,Bookshelf,Furniture,East,17,81.33,1382.61,4.8
+2026-10-14,Smartphone,Electronics,Central,5,458.68,2293.4,2.5
+2026-11-13,Coffee Maker,Home & Kitchen,South,20,56.85,1137.0,4.1
+2026-10-07,Coffee Maker,Home & Kitchen,North,17,79.08,1344.36,3.9
+2026-10-17,Coffee Maker,Home & Kitchen,East,2,40.28,80.56,2.5
+2026-12-11,Desk Lamp,Home & Kitchen,North,18,46.76,841.68,2.3
+2026-11-17,Headphones,Electronics,Central,18,29.5,531.0,3.7
+2026-11-16,Vacuum Cleaner,Home & Kitchen,North,5,129.62,648.1,4.7
+2026-11-15,Smart TV,Electronics,Central,8,933.55,7468.4,4.7
+2026-10-31,Vacuum Cleaner,Home & Kitchen,South,20,292.38,5847.6,4.9
+2026-11-12,Headphones,Electronics,West,14,28.1,393.4,4.4
+2026-12-29,Smart TV,Electronics,North,9,527.36,4746.24,3.1
+2026-11-28,Laptop,Electronics,East,16,916.83,14669.28,2.9
+2026-10-25,Smart TV,Electronics,West,8,418.93,3351.44,3.0
+2026-12-05,Smartphone,Electronics,West,9,510.69,4596.21,4.0
+2026-10-15,Office Chair,Furniture,East,11,478.73,5266.03,2.5
+2026-11-25,Coffee Maker,Home & Kitchen,East,2,48.67,97.34,4.2
+2026-12-05,Blender,Home & Kitchen,North,14,66.37,929.18,3.2
+2026-12-30,Standing Desk,Furniture,West,7,427.36,2991.52,2.0
+2026-10-09,Office Chair,Furniture,East,7,277.48,1942.36,3.9
+2026-11-08,Bookshelf,Furniture,Central,4,202.36,809.44,2.9
+2026-11-07,Vacuum Cleaner,Home & Kitchen,Central,11,212.55,2338.05,2.4
+2026-10-23,Vacuum Cleaner,Home & Kitchen,Central,13,275.78,3585.14,3.7
+2026-11-08,Vacuum Cleaner,Home & Kitchen,East,18,311.76,5611.68,2.6
+2026-11-29,Standing Desk,Furniture,West,20,627.35,12547.0,3.3
+2026-10-22,Smart TV,Electronics,North,17,778.55,13235.35,2.9
+2026-10-31,Bookshelf,Furniture,East,20,136.98,2739.6,2.7
+2026-11-01,Smart TV,Electronics,West,5,419.54,2097.7,3.8
+2026-12-20,Smartphone,Electronics,Central,15,548.66,8229.9,2.6
+2026-10-19,Vacuum Cleaner,Home & Kitchen,North,16,211.92,3390.72,4.7
+2026-12-29,Smartphone,Electronics,Central,14,431.3,6038.2,3.4
+2026-10-16,Office Chair,Furniture,West,8,471.11,3768.88,2.4
+2026-12-16,Desk Lamp,Home & Kitchen,East,17,59.46,1010.82,4.9
+2026-12-04,Desk Lamp,Home & Kitchen,West,20,51.68,1033.6,4.5
+2026-11-30,Office Chair,Furniture,West,15,464.02,6960.3,2.8
+2026-12-06,Smart TV,Electronics,West,9,1012.65,9113.85,3.9
+2026-11-06,Coffee Maker,Home & Kitchen,South,15,46.2,693.0,2.8
+2026-10-20,Blender,Home & Kitchen,South,18,34.83,626.94,3.1
+2026-11-22,Headphones,Electronics,East,7,33.03,231.21,3.6
+2026-11-23,Vacuum Cleaner,Home & Kitchen,West,2,167.57,335.14,4.7
+2026-12-13,Standing Desk,Furniture,West,1,728.37,728.37,3.4
+2026-11-23,Blender,Home & Kitchen,Central,10,75.21,752.1,4.2
+2026-12-02,Office Chair,Furniture,South,20,464.23,9284.6,2.8
+2026-12-25,Desk Lamp,Home & Kitchen,West,1,32.5,32.5,4.2
+2026-12-08,Desk Lamp,Home & Kitchen,North,5,59.13,295.65,4.7
+2026-10-11,Standing Desk,Furniture,West,19,631.5,11998.5,2.4
+2026-11-18,Desk Lamp,Home & Kitchen,East,6,17.26,103.56,2.6
+2026-11-18,Blender,Home & Kitchen,East,11,75.67,832.37,4.3
+2026-11-30,Vacuum Cleaner,Home & Kitchen,North,9,312.03,2808.27,4.2
+2026-10-09,Laptop,Electronics,North,12,918.17,11018.04,4.3
+2026-12-19,Smart TV,Electronics,South,7,1071.38,7499.66,2.7
+2026-10-28,Desk Lamp,Home & Kitchen,West,4,40.38,161.52,4.1
+2026-10-15,Blender,Home & Kitchen,South,6,66.35,398.1,4.9
+2026-11-09,Smartphone,Electronics,Central,19,315.41,5992.79,4.0
+2026-10-26,Vacuum Cleaner,Home & Kitchen,North,13,336.54,4375.02,3.8
+2026-11-08,Bookshelf,Furniture,Central,8,97.32,778.56,4.4
+2026-11-24,Standing Desk,Furniture,East,2,473.6,947.2,2.2
+2026-11-23,Bookshelf,Furniture,West,11,82.15,903.65,2.3
+2026-11-25,Blender,Home & Kitchen,South,15,72.44,1086.6,4.2
+2026-12-08,Bookshelf,Furniture,West,9,184.71,1662.39,3.4
+2026-11-01,Standing Desk,Furniture,North,9,461.15,4150.35,2.8
+2026-12-12,Desk Lamp,Home & Kitchen,Central,8,48.77,390.16,4.0
+2026-11-11,Blender,Home & Kitchen,South,1,59.66,59.66,3.5
+2026-12-16,Blender,Home & Kitchen,East,9,50.42,453.78,3.7
+2026-11-22,Office Chair,Furniture,West,7,179.96,1259.72,3.7
+2026-12-02,Smart TV,Electronics,West,16,916.72,14667.52,4.4
+2026-12-28,Smartphone,Electronics,South,10,432.96,4329.6,2.9
+2026-12-07,Standing Desk,Furniture,East,12,536.63,6439.56,3.3
+2026-11-28,Office Chair,Furniture,East,11,273.13,3004.43,2.9
+2026-11-10,Smart TV,Electronics,North,4,977.03,3908.12,4.2
+2026-12-01,Headphones,Electronics,East,7,52.05,364.35,4.2
+2026-10-13,Office Chair,Furniture,South,20,249.05,4981.0,2.9
+2026-12-30,Blender,Home & Kitchen,Central,6,48.14,288.84,2.4
+2026-12-29,Laptop,Electronics,South,2,1165.02,2330.04,3.9
+2026-12-13,Desk Lamp,Home & Kitchen,East,4,54.27,217.08,3.4
+2026-10-07,Desk Lamp,Home & Kitchen,East,11,23.3,256.3,4.8
+2026-11-21,Desk Lamp,Home & Kitchen,West,4,52.0,208.0,2.2
+2026-12-12,Bookshelf,Furniture,East,2,105.79,211.58,2.3
+2026-11-23,Smart TV,Electronics,Central,4,846.46,3385.84,3.8
+2026-11-18,Standing Desk,Furniture,West,8,687.85,5502.8,4.7
+2026-11-09,Coffee Maker,Home & Kitchen,Central,19,119.2,2264.8,3.9
+2026-10-27,Standing Desk,Furniture,South,4,773.8,3095.2,2.8
+2026-12-10,Smartphone,Electronics,North,6,443.92,2663.52,2.5
+2026-11-30,Vacuum Cleaner,Home & Kitchen,East,15,278.56,4178.4,2.1
+2026-11-28,Coffee Maker,Home & Kitchen,North,10,96.24,962.4,4.1
+2026-10-26,Coffee Maker,Home & Kitchen,West,19,92.89,1764.91,2.3
+2026-10-19,Smart TV,Electronics,North,5,1126.73,5633.65,2.2
+2026-12-12,Coffee Maker,Home & Kitchen,East,20,99.92,1998.4,3.3
+2026-11-04,Desk Lamp,Home & Kitchen,Central,10,46.49,464.9,3.6
+2026-11-25,Desk Lamp,Home & Kitchen,East,3,41.91,125.73,3.8
+2026-12-26,Laptop,Electronics,Central,3,921.69,2765.07,3.8
+2026-10-23,Laptop,Electronics,West,9,1182.19,10639.71,3.6
+2026-12-14,Desk Lamp,Home & Kitchen,West,9,23.17,208.53,3.9
+2026-11-22,Desk Lamp,Home & Kitchen,East,3,36.15,108.45,3.0
+2026-12-28,Smartphone,Electronics,West,6,497.88,2987.28,2.9
+2026-10-12,Vacuum Cleaner,Home & Kitchen,East,18,128.44,2311.92,2.8
+2026-10-01,Smartphone,Electronics,Central,13,818.95,10646.35,3.4
+2026-12-19,Laptop,Electronics,West,7,1138.83,7971.81,3.9
+2026-10-17,Laptop,Electronics,East,7,950.29,6652.03,3.3
+2026-12-20,Desk Lamp,Home & Kitchen,Central,4,16.3,65.2,4.4
+2026-12-10,Headphones,Electronics,West,10,93.85,938.5,2.3
+2026-12-22,Smartphone,Electronics,South,15,868.24,13023.6,3.5
+2026-11-23,Coffee Maker,Home & Kitchen,West,17,96.43,1639.31,4.9
+2026-11-19,Smart TV,Electronics,South,15,841.01,12615.15,4.8
+2026-11-05,Office Chair,Furniture,West,5,452.41,2262.05,3.0
+2026-11-06,Office Chair,Furniture,East,9,437.19,3934.71,4.5
+2026-11-27,Standing Desk,Furniture,Central,16,732.63,11722.08,3.5
+2026-11-18,Blender,Home & Kitchen,West,18,75.77,1363.86,4.8
+2026-10-30,Smart TV,Electronics,West,8,857.44,6859.52,2.1
+2026-12-24,Desk Lamp,Home & Kitchen,South,13,32.37,420.81,3.5
+2026-12-15,Laptop,Electronics,East,5,1126.72,5633.6,4.6
+2026-11-28,Desk Lamp,Home & Kitchen,North,4,38.67,154.68,4.2
+2026-11-03,Vacuum Cleaner,Home & Kitchen,East,5,137.21,686.05,3.9
+2026-12-26,Vacuum Cleaner,Home & Kitchen,Central,3,315.91,947.73,3.1
+2026-10-05,Blender,Home & Kitchen,Central,16,82.34,1317.44,2.2
+2026-10-12,Bookshelf,Furniture,West,10,249.56,2495.6,4.9
+2026-12-28,Bookshelf,Furniture,East,4,155.43,621.72,4.7
+2026-11-07,Laptop,Electronics,East,11,1347.11,14818.21,3.1
+2026-12-12,Headphones,Electronics,South,8,91.4,731.2,2.5
+2026-12-19,Smartphone,Electronics,South,20,822.5,16450.0,3.5
+2026-12-21,Standing Desk,Furniture,East,5,416.09,2080.45,3.4
+2026-11-29,Bookshelf,Furniture,East,1,232.81,232.81,4.0
+2026-11-14,Headphones,Electronics,Central,3,80.22,240.66,2.9
+2026-11-08,Vacuum Cleaner,Home & Kitchen,South,9,225.07,2025.63,5.0
+2026-12-13,Desk Lamp,Home & Kitchen,East,4,25.67,102.68,3.7
+2026-12-24,Coffee Maker,Home & Kitchen,West,1,118.24,118.24,2.8
+2026-12-03,Standing Desk,Furniture,East,2,755.31,1510.62,4.3
+2026-10-29,Smart TV,Electronics,South,20,1041.55,20831.0,3.9
+2026-12-20,Bookshelf,Furniture,North,5,186.8,934.0,2.9
+2026-10-17,Desk Lamp,Home & Kitchen,North,2,41.08,82.16,4.7
+2026-10-17,Blender,Home & Kitchen,Central,14,40.54,567.56,4.6
+2026-11-04,Blender,Home & Kitchen,South,17,60.11,1021.87,2.8
+2026-11-13,Desk Lamp,Home & Kitchen,North,10,48.6,486.0,3.4
+2026-10-29,Smartphone,Electronics,West,5,752.49,3762.45,4.9
+2026-11-20,Office Chair,Furniture,North,12,181.61,2179.32,2.8
+2026-12-26,Smartphone,Electronics,East,15,521.15,7817.25,3.8
+2026-10-30,Bookshelf,Furniture,West,12,98.42,1181.04,2.1
+2026-10-29,Office Chair,Furniture,North,11,470.34,5173.74,3.9
+2026-10-15,Desk Lamp,Home & Kitchen,South,10,44.22,442.2,2.1
+2026-10-15,Laptop,Electronics,North,10,1496.95,14969.5,2.7
+2026-11-17,Office Chair,Furniture,Central,5,286.03,1430.15,3.3
+2026-12-02,Headphones,Electronics,Central,14,106.87,1496.18,3.2
+2026-10-28,Coffee Maker,Home & Kitchen,West,2,95.22,190.44,3.3
+2026-12-27,Smart TV,Electronics,East,12,479.48,5753.76,3.6
+2026-11-05,Bookshelf,Furniture,South,12,90.29,1083.48,4.9
+2026-12-22,Desk Lamp,Home & Kitchen,Central,3,44.82,134.46,4.9
+2026-10-17,Laptop,Electronics,Central,11,932.68,10259.48,2.6
+2026-10-30,Office Chair,Furniture,East,7,355.23,2486.61,4.3
+2026-10-19,Standing Desk,Furniture,South,1,438.64,438.64,3.6
+2026-10-04,Headphones,Electronics,South,4,107.63,430.52,2.0
+2026-10-23,Smart TV,Electronics,East,19,659.02,12521.38,2.2
+2026-10-09,Vacuum Cleaner,Home & Kitchen,West,17,146.14,2484.38,3.3
+2026-11-27,Blender,Home & Kitchen,Central,17,65.62,1115.54,2.7
+2026-12-24,Standing Desk,Furniture,Central,2,663.62,1327.24,2.9
+2026-12-01,Bookshelf,Furniture,West,1,90.34,90.34,3.3
+2026-11-26,Smartphone,Electronics,North,16,727.44,11639.04,4.7
+2026-10-17,Blender,Home & Kitchen,East,20,38.9,778.0,3.9
+2026-11-18,Standing Desk,Furniture,Central,18,656.08,11809.44,3.6
+2026-10-13,Desk Lamp,Home & Kitchen,North,17,42.24,718.08,4.6
+2026-10-28,Bookshelf,Furniture,West,18,202.54,3645.72,3.4
+2026-11-28,Smart TV,Electronics,West,14,671.15,9396.1,3.2
+2026-12-25,Smartphone,Electronics,East,11,556.06,6116.66,3.1
+2026-10-11,Headphones,Electronics,North,16,33.39,534.24,3.3
+2026-12-15,Blender,Home & Kitchen,Central,5,63.38,316.9,3.7
+2026-12-25,Bookshelf,Furniture,West,4,149.84,599.36,4.6
+2026-11-15,Laptop,Electronics,North,10,1200.31,12003.1,3.7
+2026-10-29,Smart TV,Electronics,North,5,925.39,4626.95,3.1
+2026-11-05,Office Chair,Furniture,Central,12,190.21,2282.52,2.7
+2026-12-19,Vacuum Cleaner,Home & Kitchen,Central,18,344.15,6194.7,4.0
+2026-12-24,Office Chair,Furniture,East,1,363.15,363.15,2.1
+2026-11-14,Coffee Maker,Home & Kitchen,North,10,113.72,1137.2,2.5
+2026-10-09,Headphones,Electronics,South,19,107.17,2036.23,4.2
+2026-10-28,Laptop,Electronics,West,3,1309.58,3928.74,3.3
+2026-11-11,Blender,Home & Kitchen,Central,6,52.2,313.2,3.8
+2026-12-19,Laptop,Electronics,North,5,868.06,4340.3,4.0
+2026-12-02,Coffee Maker,Home & Kitchen,Central,15,92.96,1394.4,3.3
+2026-10-15,Coffee Maker,Home & Kitchen,East,7,100.4,702.8,3.3
+2026-12-25,Coffee Maker,Home & Kitchen,East,19,78.93,1499.67,2.1
+2026-10-27,Vacuum Cleaner,Home & Kitchen,East,20,132.6,2652.0,4.8
+2026-10-16,Headphones,Electronics,North,9,61.18,550.62,3.5
+2026-12-08,Vacuum Cleaner,Home & Kitchen,South,6,149.71,898.26,3.5
+2026-10-06,Bookshelf,Furniture,West,12,92.25,1107.0,2.1
+2026-12-13,Smartphone,Electronics,West,11,645.46,7100.06,4.1
+2026-10-03,Vacuum Cleaner,Home & Kitchen,East,10,146.49,1464.9,2.5
+2026-11-16,Standing Desk,Furniture,North,15,716.01,10740.15,3.3
+2026-11-21,Smartphone,Electronics,Central,8,561.41,4491.28,2.2
+2026-10-22,Coffee Maker,Home & Kitchen,North,11,57.73,635.03,3.5
+2026-11-14,Smartphone,Electronics,East,17,605.97,10301.49,4.2
+2026-10-19,Bookshelf,Furniture,East,5,120.17,600.85,2.6
+2026-12-23,Standing Desk,Furniture,North,5,680.11,3400.55,2.5
+2026-12-12,Bookshelf,Furniture,Central,16,158.87,2541.92,3.3
+2026-12-20,Standing Desk,Furniture,East,20,461.6,9232.0,2.5
+2026-11-08,Smartphone,Electronics,East,16,565.32,9045.12,3.8
+2026-11-29,Blender,Home & Kitchen,West,17,34.45,585.65,2.1
+2026-10-12,Blender,Home & Kitchen,Central,10,34.6,346.0,3.8
+2026-10-06,Vacuum Cleaner,Home & Kitchen,West,15,253.48,3802.2,4.7
+2026-11-30,Standing Desk,Furniture,Central,7,460.76,3225.32,2.5
+2026-11-13,Laptop,Electronics,North,15,827.63,12414.45,3.5
+2026-11-26,Headphones,Electronics,West,2,55.97,111.94,3.6
+2026-11-06,Standing Desk,Furniture,West,6,481.95,2891.7,3.2
+2026-12-20,Blender,Home & Kitchen,East,20,33.14,662.8,2.2
+2026-11-06,Smartphone,Electronics,East,18,707.03,12726.54,4.2
+2026-11-12,Bookshelf,Furniture,North,20,228.46,4569.2,3.7
+2026-12-23,Headphones,Electronics,West,12,63.78,765.36,2.4
+2026-12-22,Smartphone,Electronics,East,10,635.35,6353.5,4.4
+2026-12-25,Bookshelf,Furniture,West,17,95.89,1630.13,3.5
+2026-10-28,Laptop,Electronics,East,12,981.65,11779.8,4.8
+2026-10-18,Desk Lamp,Home & Kitchen,South,7,25.19,176.33,2.2
+2026-12-07,Smartphone,Electronics,North,17,762.52,12962.84,4.0
+2026-10-20,Standing Desk,Furniture,South,5,598.62,2993.1,2.5
+2026-10-06,Standing Desk,Furniture,West,6,660.59,3963.54,3.1
+2026-11-27,Smart TV,Electronics,South,15,888.48,13327.2,3.6
+2026-10-25,Coffee Maker,Home & Kitchen,East,16,112.32,1797.12,4.0
+2026-11-06,Standing Desk,Furniture,West,15,530.84,7962.6,3.5
+2026-12-17,Vacuum Cleaner,Home & Kitchen,South,6,307.88,1847.28,4.6
+2026-12-10,Laptop,Electronics,North,16,1405.59,22489.44,4.1
+2026-10-21,Office Chair,Furniture,East,4,249.77,999.08,3.3
+2026-10-12,Office Chair,Furniture,South,5,440.87,2204.35,4.5
+2026-11-20,Blender,Home & Kitchen,Central,1,54.89,54.89,3.1
+2026-10-04,Vacuum Cleaner,Home & Kitchen,East,3,206.23,618.69,4.8
+2026-10-18,Bookshelf,Furniture,North,11,214.53,2359.83,2.9
+2026-11-30,Desk Lamp,Home & Kitchen,West,5,49.15,245.75,3.8
+2026-10-20,Smartphone,Electronics,Central,1,453.55,453.55,4.8
+2026-11-06,Standing Desk,Furniture,South,17,511.63,8697.71,2.9
+2026-12-19,Laptop,Electronics,West,8,1064.87,8518.96,2.2
+2026-12-20,Desk Lamp,Home & Kitchen,Central,20,39.12,782.4,3.7
+2026-12-18,Headphones,Electronics,East,10,78.65,786.5,2.7
+2026-10-11,Vacuum Cleaner,Home & Kitchen,Central,6,272.81,1636.86,4.9
+2026-12-04,Smartphone,Electronics,Central,17,626.45,10649.65,2.1
+2026-11-17,Desk Lamp,Home & Kitchen,East,2,43.61,87.22,4.2
+2026-12-24,Blender,Home & Kitchen,North,3,50.69,152.07,4.3
+2026-12-09,Blender,Home & Kitchen,East,5,32.66,163.3,4.4
+2026-12-01,Headphones,Electronics,South,15,147.6,2214.0,4.4
+2026-10-26,Smartphone,Electronics,North,15,322.19,4832.85,4.4
+2026-12-05,Laptop,Electronics,West,11,1450.03,15950.33,5.0
+2026-12-22,Office Chair,Furniture,South,16,238.66,3818.56,2.9
+2026-11-17,Laptop,Electronics,West,11,954.91,10504.01,4.7
+2026-10-24,Desk Lamp,Home & Kitchen,West,13,30.26,393.38,4.1
+2026-10-11,Blender,Home & Kitchen,West,17,46.0,782.0,2.2
+2026-11-11,Standing Desk,Furniture,North,6,572.74,3436.44,2.2
+2026-12-17,Bookshelf,Furniture,West,10,132.1,1321.0,2.5
+2026-11-15,Desk Lamp,Home & Kitchen,Central,12,35.12,421.44,5.0
+2026-12-21,Coffee Maker,Home & Kitchen,West,2,46.0,92.0,3.1
+2026-10-19,Bookshelf,Furniture,Central,6,241.97,1451.82,4.0
+2026-10-31,Desk Lamp,Home & Kitchen,East,2,20.68,41.36,3.1
+2026-12-26,Standing Desk,Furniture,West,2,602.55,1205.1,4.8
+2026-12-13,Blender,Home & Kitchen,South,15,75.79,1136.85,3.6

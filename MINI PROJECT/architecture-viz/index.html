@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Grievance System — Animated Architecture</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#e8e8f0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow:hidden}
+canvas{display:block}
+h1{position:absolute;top:16px;left:20px;font-size:18px;letter-spacing:.3px;opacity:.9}
+.legend{position:absolute;bottom:16px;left:20px;font-size:12px;opacity:.7}
+</style>
+</head>
+<body>
+<h1>Online Grievance System — BATCH 15 · Animated Block Diagram</h1>
+<canvas id="c"></canvas>
+<canvas id="overlay"></canvas>
+<div class="legend">Latency-throughput inspired isometric flow · Autoplays</div>
+<script>
+const c=document.getElementById('c'), o=document.getElementById('overlay');
+const ctx=c.getContext('2d'), octx=o.getContext('2d');
+let W,H;
+function resize(){W=c.width=o.width=innerWidth;H=c.height=o.height=innerHeight}
+addEventListener('resize',resize);resize();
+
+const layers=[
+ {name:'Client Layer',y:0.12},
+ {name:'CDN & Edge Layer',y:0.30},
+ {name:'Application Layer',y:0.48},
+ {name:'Data & Storage Layer',y:0.66},
+ {name:'External Notification Gateway',y:0.84},
+];
+const blocks=[
+ /* Client */
+ {id:'UI',layer:0,x:-480,y:0,size:110,label:'Apple Liquid Glass & Pebble UI',color:'#7c5cff'},
+ {id:'NAV',layer:0,x:-320,y:0,size:110,label:'Floating Liquid Bottom Nav & Header',color:'#5c7bff'},
+ {id:'ORBIT',layer:0,x:-160,y:0,size:110,label:'6-Digit Circular Orbit OTP Module',color:'#5cffa8'},
+ {id:'TRACK',layer:0,x:0,y:0,size:110,label:'Live Package-Style Milestone Tracker',color:'#ffa65c'},
+ {id:'WALL',layer:0,x:160,y:0,size:110,label:'Public Transparency Wall Feed',color:'#ff5c8a'},
+ {id:'CHAT',layer:0,x:320,y:0,size:110,label:'Interactive Policy & FAQ Bot',color:'#5cffd0'},
+ /* Edge */
+ {id:'VCL',layer:1,x:-80,y:0,size:130,label:'Vercel Serverless Platform',color:'#0ea5e9'},
+ {id:'ROUTE',layer:1,x:180,y:0,size:130,label:'Path Rewriter /api/* -> Backend Functions',color:'#0ea5e9'},
+ /* Application */
+ {id:'AUTH',layer:2,x:-400,y:0,size:120,label:'JWT Authentication & Role Middleware',color:'#f59e0b'},
+ {id:'OTP_ENGINE',layer:2,x:-240,y:0,size:120,label:'Cryptographic 6-Digit OTP Generator & Validator',color:'#f59e0b'},
+ {id:'ROUTER',layer:2,x:-80,y:0,size:120,label:'Department Auto-Router & Triage Engine',color:'#f59e0b'},
+ {id:'SLA',layer:2,x:80,y:0,size:120,label:'SLA Countdown & Auto-Escalation Engine',color:'#f59e0b'},
+ {id:'DUPE',layer:2,x:240,y:0,size:120,label:'Tokenized Jaccard Duplicate Detector',color:'#f59e0b'},
+ {id:'TREND',layer:2,x:400,y:0,size:120,label:'7-Day 5+ Systemic Pattern Detector',color:'#f59e0b'},
+ {id:'AUDIT',layer:2,x:560,y:0,size:120,label:'Immutable Event Audit Logger',color:'#f59e0b'},
+ /* Data */
+ {id:'DB',layer:3,x:-160,y:0,size:140,label:'PostgreSQL Database - Neon Cloud Serverless',color:'#10b981'},
+ {id:'MEM',layer:3,x:160,y:0,size:140,label:'Resilient In-Memory Fallback Cache',color:'#10b981'},
+ {id:'UPLOADS',layer:3,x:480,y:0,size:140,label:'Multer Encrypted File System',color:'#10b981'},
+ /* External */
+ {id:'SMTP',layer:4,x:-200,y:0,size:120,label:'Gmail SMTP Gateway: rymec.ismart12@gmail.com',color:'#ec4899'},
+ {id:'QR_GEN',layer:4,x:200,y:0,size:120,label:'Dynamic QR Code SVG Generator',color:'#ec4899'},
+];
+const edges=[
+ ['UI','ROUTE'],['NAV','ROUTE'],['ORBIT','ROUTE'],['TRACK','ROUTE'],['WALL','ROUTE'],['CHAT','ROUTE'],
+ ['ROUTE','VCL'],
+ ['VCL','AUTH'],['VCL','OTP_ENGINE'],['VCL','ROUTER'],['VCL','SLA'],['VCL','DUPE'],['VCL','TREND'],['VCL','AUDIT'],
+ ['AUTH','DB'],['ROUTER','DB'],['SLA','DB'],['DUPE','DB'],['TREND','DB'],['AUDIT','DB'],
+ ['OTP_ENGINE','SMTP'],['SLA','SMTP'],
+ ['ROUTER','QR_GEN'],['VCL','UPLOADS'],
+];
+const byId=Object.fromEntries(blocks.map(b=>[b.id,b]));
+const flows=edges.flatMap(([a,b])=>[{from:a,to:b,time:Math.random()*6000},{from:b,to:a,time:Math.random()*6000}]);
+
+function iso(x,y,z){const s=0.6;return {X:x*s - y*s, Y:x*s*0.3 + y*s*0.3 - z*0.85}}
+
+function draw(){
+ const t=performance.now()*0.001;
+ ctx.clearRect(0,0,W,H);
+ octx.clearRect(0,0,W,H);
+ // grid
+ ctx.globalAlpha=0.05;
+ for(let i=-10;i<10;i++){ctx.beginPath();ctx.moveTo(W/2+i*60-H/2,W/2);ctx.lineTo(W/2+i*60+H/2,W/2);ctx.stroke()}
+ // blocks
+ blocks.forEach(b=>{
+  const layerY=layers[b.layer].y*H;
+  const p=iso(b.x*0.9,b.y*0.9,layerY);
+  const cx=W/2+ p.X,cy=H/2+ p.Y;
+  // shadow
+  ctx.globalAlpha=0.08;ctx.fillStyle='#000';ctx.beginPath();ctx.ellipse(cx+14,cy+14,b.size*0.9,b.size*0.45,0,0,Math.PI*2);ctx.fill();
+  // body
+  const grad=ctx.createLinearGradient(cx-b.size,cy-b.size,cx+b.size,cy+b.size);
+  grad.addColorStop(0,b.color+'cc');grad.addColorStop(1,b.color+'33');
+  ctx.globalAlpha=1;ctx.fillStyle=grad;
+  ctx.beginPath();ctx.roundRect(cx-b.size*0.5,cy-b.size*0.35,b.size,b.size*0.7,22);ctx.fill();
+  ctx.strokeStyle=b.color;ctx.lineWidth=2;ctx.stroke();
+  // text
+  ctx.fillStyle='#e8e8f0';ctx.font='11px Inter';ctx.textAlign='center';
+  wrapText(b.label,cx,cy+b.size*0.42,110,13);
+ });
+ // animated flows
+ octx.lineCap='round';
+ flows.forEach(f=>{
+  const a=byId[f.from],b=byId[f.to];
+  if(!a||!b)return;
+  const ay=layers[a.layer].y*H,by=layers[b.layer].y*H;
+  const ap=iso(a.x*0.9,a.y*0.9,ay),bp=iso(b.x*0.9,b.y*0.9,by);
+  const ax=W/2+ap.X,ayc=H/2+ap.Y,bx=W/2+bp.X,byc=H/2+bp.Y;
+  const progress=((t*0.3+f.time%6)/6)%1;
+  const x=ax+(bx-ax)*progress, y=ayc+(byc-ayc)*progress;
+  octx.globalAlpha=0.9; octx.fillStyle='#9efcff';
+  octx.beginPath(); octx.arc(x,y,4,0,Math.PI*2); octx.fill();
+  octx.globalAlpha=0.25; octx.strokeStyle='#9efcff'; octx.lineWidth=2;
+  octx.beginPath(); octx.moveTo(ax,ayc); octx.lineTo(bx,byc); octx.stroke();
+ });
+ requestAnimationFrame(draw);
+}
+function wrapText(text,x,y,maxW,maxH){
+ const words=text.split(' '),lines=[];let line='';
+ words.forEach(w=>{const test=line+w+' ';if(ctx.measureText(test).width>maxW && line){lines.push(line);line=w+' '}else line=test});
+ lines.push(line);
+ lines.slice(0,2).forEach((ln,i)=>{ctx.fillText(ln,x,y+(i*14))});
+}
+draw();
+</script>
+</body>
+</html>
