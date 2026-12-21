@@ -1,0 +1,11 @@
+# Keep this repo focused on QSkill Internship only
+CRICKET-SCORECARD/
+"MINI PROJECT"/
+.claude/
+__pycache__/
+*.pyc
+*.joblib
+*.png
+*.csv
+.env
+node_modules/
